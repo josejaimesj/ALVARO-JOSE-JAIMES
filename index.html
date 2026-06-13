@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Estabilización química de subrasantes con cal y cemento Portland · Á. J. Jaimes Jiménez</title>
+<meta name="description" content="Revisión sistemática sobre estabilización química de subrasantes con cal y cemento Portland para estructuras de pavimento. Autor: Álvaro José Jaimes Jiménez." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0F2942;
+    --navy-2:#1F3A5F;
+    --blue:#2E75B6;
+    --blue-soft:#EAF1F8;
+    --accent:#C98A2B;
+    --bg:#F7F5F0;
+    --card:#FFFFFF;
+    --ink:#1A1F2B;
+    --ink-soft:#465061;
+    --line:#E2E6EC;
+    --shadow:0 10px 30px rgba(15,41,66,.08);
+    --shadow-lg:0 24px 60px rgba(15,41,66,.14);
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;color:var(--navy);line-height:1.2}
+  h1{font-size:clamp(2rem,5vw,3.4rem)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:1rem}
+  h3{font-size:1.2rem;margin-bottom:.5rem}
+  p{color:var(--ink-soft)}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* NAV */
+  nav{
+    position:sticky;top:0;z-index:100;
+    backdrop-filter:saturate(180%) blur(14px);
+    background:rgba(247,245,240,.88);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:1180px;margin:0 auto;
+    padding:.85rem 1.5rem;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  .brand{
+    font-family:'Fraunces',serif;font-weight:600;color:var(--navy);
+    font-size:1.05rem;letter-spacing:-.01em;
+  }
+  .brand span{color:var(--accent)}
+  .nav-links{display:flex;gap:1.3rem;list-style:none;flex-wrap:wrap}
+  .nav-links a{
+    color:var(--ink-soft);font-size:.92rem;font-weight:500;
+    padding:.35rem .1rem;border-bottom:2px solid transparent;
+    transition:color .2s,border-color .2s;
+  }
+  .nav-links a:hover{color:var(--navy);border-bottom-color:var(--accent);text-decoration:none}
+  .menu-btn{
+    display:none;background:none;border:0;font-size:1.5rem;color:var(--navy);cursor:pointer;
+  }
+
+  /* HERO */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      linear-gradient(135deg,rgba(15,41,66,.92),rgba(31,58,95,.78)),
+      url('https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1600&q=70') center/cover;
+    color:#fff;
+    padding:7rem 1.5rem 5.5rem;
+  }
+  .hero-inner{max-width:1080px;margin:0 auto;text-align:center}
+  .hero-kicker{
+    display:inline-block;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    padding:.4rem 1rem;border-radius:99px;
+    font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+    margin-bottom:1.5rem;
+  }
+  .hero h1{color:#fff;max-width:900px;margin:0 auto 1.2rem;letter-spacing:-.02em}
+  .hero-sub{
+    font-family:'Fraunces',serif;font-style:italic;
+    color:rgba(255,255,255,.78);font-size:1.1rem;margin-bottom:2rem;
+  }
+  .hero-meta{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem 1.5rem;
+    font-size:.9rem;color:rgba(255,255,255,.85);
+  }
+  .hero-meta span::before{content:"·";margin-right:1.5rem;color:rgba(255,255,255,.4)}
+  .hero-meta span:first-child::before{content:"";margin:0}
+  .hero-cta{margin-top:2.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:.85rem 1.6rem;border-radius:8px;
+    font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,43,.4);text-decoration:none}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.1);text-decoration:none}
+
+  /* SECTION SHELL */
+  section{padding:5rem 1.5rem;scroll-margin-top:70px}
+  .container{max-width:1180px;margin:0 auto}
+  .section-head{text-align:center;max-width:760px;margin:0 auto 3rem}
+  .section-head .eyebrow{
+    color:var(--accent);font-weight:600;letter-spacing:.15em;text-transform:uppercase;
+    font-size:.78rem;margin-bottom:.7rem;
+  }
+  .section-head p{margin-top:.8rem;font-size:1.05rem}
+
+  /* RESUMEN cards */
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);padding:1.8rem;
+    box-shadow:var(--shadow);border:1px solid var(--line);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .card .ico{
+    width:48px;height:48px;border-radius:12px;
+    background:var(--blue-soft);color:var(--navy);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.4rem;margin-bottom:1rem;
+  }
+
+  /* PROBLEMA / two-col */
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .two-col{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+  .two-col img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+  .two-col h2{margin-bottom:1.2rem}
+  .two-col p+p{margin-top:1rem}
+  .pill-list{list-style:none;margin-top:1.5rem}
+  .pill-list li{
+    padding:.85rem 1rem;background:var(--blue-soft);border-radius:10px;
+    margin-bottom:.6rem;color:var(--navy);font-weight:500;font-size:.95rem;
+    border-left:3px solid var(--accent);
+  }
+
+  /* METODOLOGÍA */
+  .prisma-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:2rem}
+  .prisma-box{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.4rem;
+    text-align:center;position:relative;
+  }
+  .prisma-box .step{
+    position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+    background:var(--navy);color:#fff;width:28px;height:28px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;
+  }
+  .prisma-box h4{color:var(--navy);font-size:1rem;margin:.5rem 0;font-weight:600;font-family:'Inter',sans-serif}
+  .prisma-box p{font-size:.88rem}
+
+  /* HALLAZGOS comparativa */
+  .comp{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+  .comp-card{
+    background:#fff;border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow);
+    border-top:5px solid var(--blue);
+  }
+  .comp-card.cement{border-top-color:var(--accent)}
+  .comp-card h3{font-family:'Fraunces',serif;font-size:1.45rem;margin-bottom:.3rem}
+  .comp-card .lead{font-size:.92rem;color:var(--ink-soft);margin-bottom:1.2rem;font-style:italic}
+  .comp-card ul{list-style:none}
+  .comp-card li{
+    padding:.6rem 0;border-bottom:1px solid var(--line);
+    font-size:.93rem;display:flex;align-items:flex-start;gap:.6rem;
+  }
+  .comp-card li:last-child{border-bottom:0}
+  .comp-card li::before{content:"▸";color:var(--accent);font-weight:700}
+
+  /* TABLA comparativa */
+  .tbl-wrap{overflow-x:auto;margin-top:2rem;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+  th{
+    background:var(--navy);color:#fff;padding:1rem;text-align:left;
+    font-weight:600;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;
+  }
+  td{padding:.9rem 1rem;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+  tr:last-child td{border-bottom:0}
+  tr:nth-child(even) td{background:#FAFBFC}
+  td:first-child{font-weight:600;color:var(--navy)}
+
+  /* TIMELINE */
+  .timeline{position:relative;max-width:820px;margin:3rem auto 0;padding-left:2rem}
+  .timeline::before{
+    content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(180deg,var(--blue),var(--accent));
+  }
+  .tl-item{position:relative;padding-bottom:2.2rem;padding-left:1.8rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.3rem;top:6px;width:18px;height:18px;
+    border-radius:50%;background:#fff;border:3px solid var(--accent);
+    box-shadow:0 0 0 4px var(--bg);
+  }
+  .tl-item h4{
+    color:var(--navy);font-family:'Inter',sans-serif;font-weight:600;
+    margin-bottom:.3rem;font-size:1.05rem;
+  }
+  .tl-item .when{
+    display:inline-block;background:var(--blue-soft);color:var(--navy);
+    padding:.15rem .65rem;border-radius:99px;font-size:.75rem;
+    font-weight:600;letter-spacing:.05em;margin-bottom:.4rem;
+  }
+  .tl-item p{font-size:.93rem}
+
+  /* CALLOUT etringita */
+  .callout{
+    background:linear-gradient(135deg,#FEF7E6,#FEEBC8);
+    border-left:5px solid var(--accent);border-radius:var(--radius);
+    padding:2rem;margin-top:2.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start;
+  }
+  .callout .icon-big{font-size:2.2rem;line-height:1}
+  .callout h3{color:#7A4F00;margin-bottom:.5rem}
+  .callout p{color:#5C3D00}
+
+  /* CONCLUSIONES */
+  .conclusion-wrap{
+    background:var(--navy);color:#fff;border-radius:var(--radius);
+    padding:3rem 2.5rem;margin-top:2rem;
+  }
+  .conclusion-wrap h2{color:#fff}
+  .conclusion-wrap p{color:rgba(255,255,255,.85);margin-bottom:1rem;font-size:1.02rem}
+  .conclusion-wrap p+p{margin-top:.5rem}
+
+  /* REFERENCIAS */
+  .ref-list{list-style:none;display:grid;gap:.8rem}
+  .ref-list li{
+    background:#fff;padding:1rem 1.2rem;border-radius:10px;
+    border-left:3px solid var(--blue);font-size:.9rem;color:var(--ink-soft);
+    box-shadow:0 2px 8px rgba(15,41,66,.04);
+  }
+  .ref-list li strong{color:var(--navy);font-weight:600}
+
+  /* IA disclosure */
+  .ia-box{
+    background:#fff;border:1px dashed var(--blue);border-radius:var(--radius);
+    padding:2rem;max-width:840px;margin:0 auto;
+  }
+  .ia-box h3{color:var(--navy);margin-bottom:1rem;display:flex;align-items:center;gap:.6rem}
+  .ia-box p{font-size:.95rem}
+
+  /* FOOTER */
+  footer{
+    background:var(--navy);color:rgba(255,255,255,.75);
+    padding:3rem 1.5rem 2rem;text-align:center;
+  }
+  footer .container{display:grid;gap:1rem}
+  footer .author{font-family:'Fraunces',serif;font-size:1.2rem;color:#fff}
+  footer a{color:rgba(255,255,255,.85)}
+  footer .small{font-size:.82rem;color:rgba(255,255,255,.55);margin-top:1.5rem}
+
+  /* BACK TO TOP */
+  #toTop{
+    position:fixed;bottom:24px;right:24px;
+    background:var(--navy);color:#fff;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    font-size:1.2rem;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+    box-shadow:var(--shadow-lg);z-index:99;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{transform:translateY(-3px);background:var(--accent)}
+
+  /* ANIMACIONES */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* RESPONSIVE */
+  @media (max-width:840px){
+    .two-col{grid-template-columns:1fr}
+    .comp{grid-template-columns:1fr}
+    .callout{grid-template-columns:1fr;text-align:center}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:#fff;flex-direction:column;padding:1rem 1.5rem;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex}
+    .menu-btn{display:block}
+    .hero{padding:5rem 1.2rem 4rem}
+    section{padding:3.5rem 1.2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav>
+  <div class="nav-inner">
+    <div class="brand">Subrasantes <span>·</span> Cal &amp; Cemento</div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menú">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#resumen">Resumen</a></li>
+      <li><a href="#problema">Problema</a></li>
+      <li><a href="#metodo">Metodología</a></li>
+      <li><a href="#hallazgos">Hallazgos</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#conclusiones">Conclusiones</a></li>
+      <li><a href="#referencias">Referencias</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-kicker">Revisión sistemática · PRISMA 2020</div>
+    <h1>Estabilización química de subrasantes con cal y cemento Portland</h1>
+    <p class="hero-sub">Cuando la subrasante decide la vida del pavimento: una comparación basada en evidencia entre dos aglomerantes cálcicos.</p>
+    <div class="hero-meta">
+      <span>Álvaro José Jaimes Jiménez</span>
+      <span>Universidad del Valle · UCEVA</span>
+      <span>Tuluá, Colombia</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#resumen" class="btn btn-primary">Explorar la revisión</a>
+      <a href="#referencias" class="btn btn-ghost">Ver referencias</a>
+    </div>
+  </div>
+</header>
+
+<!-- RESUMEN -->
+<section id="resumen">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Visión general</div>
+      <h2>¿De qué trata esta revisión?</h2>
+      <p>Los pavimentos viven o mueren con su subrasante. Cuando el suelo es arcilloso, expansivo o saturable, las capas superiores se fisuran, se ahuellan y fallan antes de tiempo. La estabilización química con <strong>cal</strong> y <strong>cemento Portland</strong> es una vía in situ para corregir el problema sin excavar y reemplazar.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="ico">🧪</div>
+        <h3>Mecanismo</h3>
+        <p>La cal actúa por intercambio catiónico y reacciones puzolánicas. El cemento, por hidratación primaria que forma gel C-S-H y une los agregados del suelo.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico">📊</div>
+        <h3>Propiedades</h3>
+        <p>Ambos aglomerantes reducen el índice de plasticidad y elevan la resistencia (UCS, CBR) y el módulo resiliente, pero con velocidades y rangos óptimos distintos.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico">⚠️</div>
+        <h3>Riesgo</h3>
+        <p>En suelos con sulfatos, la química cálcica puede generar etringita y taumasita expansivas. Caracterizar sulfatos antes de diseñar es indispensable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section id="problema" class="alt">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <div class="eyebrow" style="color:var(--accent);font-weight:600;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;margin-bottom:.7rem">Contexto</div>
+        <h2>El suelo que sostiene la vía</h2>
+        <p>En muchos proyectos, la elección entre cal y cemento se toma por costumbre o por especificación genérica, sin integrar la variabilidad mineralógica del suelo ni la presencia de sulfatos. Esa brecha entre evidencia y práctica produce fallas evitables.</p>
+        <ul class="pill-list">
+          <li>Sub o sobredosificación del aglomerante</li>
+          <li>Levantamiento sulfático en suelos sulfatados</li>
+          <li>Falta de trazabilidad entre propiedades índice y aporte estructural</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=900&q=70"
+             alt="Construcción de carretera y trabajos sobre la subrasante" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METODOLOGÍA -->
+<section id="metodo">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Metodología</div>
+      <h2>Una búsqueda con reglas claras</h2>
+      <p>La revisión sigue el protocolo <strong>PRISMA 2020</strong>, el estándar internacional para reportar revisiones sistemáticas de forma transparente y reproducible.</p>
+    </div>
+
+    <div class="grid-3 reveal">
+      <div class="card">
+        <div class="ico">🔍</div>
+        <h3>Bases de datos</h3>
+        <p>Scopus, Web of Science, ScienceDirect y SpringerLink, complementadas con normas AASHTO y ASTM.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🧭</div>
+        <h3>Ecuación booleana</h3>
+        <p>Combinación de términos del agente (lime, cement), del material (subgrade) y del desempeño (CBR, UCS, Mr, sulfate).</p>
+      </div>
+      <div class="card">
+        <div class="ico">✅</div>
+        <h3>Criterios</h3>
+        <p>Inclusión por pertinencia, datos cuantitativos e idioma; exclusión de duplicados, literatura gris y trabajos sin metodología clara.</p>
+      </div>
+    </div>
+
+    <div class="prisma-grid reveal" style="margin-top:3rem">
+      <div class="prisma-box">
+        <div class="step">1</div>
+        <h4>Identificación</h4>
+        <p>Búsqueda inicial en bases de datos y fuentes complementarias.</p>
+      </div>
+      <div class="prisma-box">
+        <div class="step">2</div>
+        <h4>Cribado</h4>
+        <p>Revisión por título y resumen; eliminación de duplicados.</p>
+      </div>
+      <div class="prisma-box">
+        <div class="step">3</div>
+        <h4>Elegibilidad</h4>
+        <p>Evaluación a texto completo con registro de exclusiones.</p>
+      </div>
+      <div class="prisma-box">
+        <div class="step">4</div>
+        <h4>Inclusión</h4>
+        <p>Síntesis narrativa cualitativa de los estudios seleccionados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HALLAZGOS -->
+<section id="hallazgos" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Hallazgos principales</div>
+      <h2>Cal vs. cemento: cada uno en su terreno</h2>
+      <p>La literatura es consistente: no hay aglomerante universalmente superior. El acierto está en emparejar el agente con el perfil del suelo.</p>
+    </div>
+
+    <div class="comp">
+      <div class="comp-card reveal">
+        <h3>🪨 Cal hidratada</h3>
+        <p class="lead">Para arcillas plásticas y expansivas</p>
+        <ul>
+          <li>Intercambio catiónico inmediato que floccula las partículas</li>
+          <li>Reduce de forma marcada el índice de plasticidad</li>
+          <li>Reacciones puzolánicas generan C-S-H y C-A-H a largo plazo</li>
+          <li>Mejora la trabajabilidad y reduce el potencial de hinchamiento</li>
+          <li>Sensible a la mineralogía: requiere sílice y alúmina disponibles</li>
+        </ul>
+      </div>
+      <div class="comp-card cement reveal">
+        <h3>🏗️ Cemento Portland</h3>
+        <p class="lead">Para suelos granulares o de baja plasticidad</p>
+        <ul>
+          <li>Hidratación primaria poco dependiente de la mineralogía</li>
+          <li>Genera gel C-S-H que une los agregados del suelo</li>
+          <li>Ganancia rápida y elevada de resistencia (UCS, CBR)</li>
+          <li>Aporta rigidez temprana al módulo resiliente</li>
+          <li>Riesgo de agrietamiento por contracción en capas rígidas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tbl-wrap reveal">
+      <table>
+        <thead>
+          <tr><th>Propiedad</th><th>Con cal</th><th>Con cemento</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Índice de plasticidad</td><td>Reducción marcada</td><td>Reducción moderada</td></tr>
+          <tr><td>Densidad seca máxima</td><td>Ligera disminución</td><td>Estable o ligero aumento</td></tr>
+          <tr><td>Humedad óptima</td><td>Aumento</td><td>Aumento leve</td></tr>
+          <tr><td>UCS</td><td>Aumento progresivo</td><td>Aumento rápido y elevado</td></tr>
+          <tr><td>CBR</td><td>Aumento significativo</td><td>Aumento significativo</td></tr>
+          <tr><td>Módulo resiliente (Mr)</td><td>Mejora a mediano/largo plazo</td><td>Mejora rápida</td></tr>
+          <tr><td>Potencial de hinchamiento</td><td>Reducción marcada</td><td>Reducción</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout reveal">
+      <div class="icon-big">⚠️</div>
+      <div>
+        <h3>El problema de los sulfatos</h3>
+        <p>Cuando hay sulfatos en el suelo o en el agua subterránea, la cal y el cemento pueden reaccionar con la alúmina liberada de las arcillas y formar <strong>etringita</strong> y, a baja temperatura, <strong>taumasita</strong>. Estos minerales ocupan más volumen que sus reactivos y generan levantamientos y fisuras. La caracterización del contenido de sulfatos antes de diseñar deja de ser opcional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO / TIMELINE -->
+<section id="proceso">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Del laboratorio al pavimento</div>
+      <h2>Cómo se decide y se ejecuta</h2>
+      <p>Un proceso simplificado de cinco etapas para llevar la decisión técnica desde el ensayo hasta la verificación en obra.</p>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <span class="when">Etapa 1</span>
+        <h4>Caracterización del suelo</h4>
+        <p>Granulometría, límites de Atterberg, mineralogía, materia orgánica y contenido de sulfatos solubles. Define qué aglomerante es viable.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Etapa 2</span>
+        <h4>Selección del aglomerante</h4>
+        <p>Cal para arcillas plásticas y activas; cemento para suelos menos reactivos. En suelos sulfatados, evaluar cementos resistentes o alternativas.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Etapa 3</span>
+        <h4>Dosificación en laboratorio</h4>
+        <p>Ensayos de UCS, CBR y, cuando es posible, módulo resiliente sobre especímenes curados para alimentar el diseño mecanístico-empírico.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Etapa 4</span>
+        <h4>Construcción controlada</h4>
+        <p>Mezclado in situ o en planta, control de humedad, compactación dentro de la ventana operativa y protocolos de curado.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Etapa 5</span>
+        <h4>Verificación en campo</h4>
+        <p>Deflectómetro de impacto (FWD) y penetrómetro dinámico de cono (DCP) confirman que se alcanza la rigidez de diseño.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCLUSIONES -->
+<section id="conclusiones" class="alt">
+  <div class="container">
+    <div class="conclusion-wrap reveal">
+      <div class="eyebrow" style="color:#FFC061;font-weight:600;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;margin-bottom:.7rem">Conclusiones</div>
+      <h2>Lo que sostiene la evidencia</h2>
+      <p>La cal y el cemento Portland ofrecen ventajas y limitaciones diferenciadas según la mineralogía del suelo y las condiciones de frontera. La cal predomina en arcillas plásticas y expansivas; el cemento aporta resistencia temprana en suelos menos reactivos.</p>
+      <p>La evidencia respalda el beneficio estructural de las subrasantes químicamente mejoradas, pero su aprovechamiento exige caracterizar el módulo resiliente curado y no quedarse solo en propiedades índice.</p>
+      <p>La formación de etringita y taumasita en suelos sulfatados es el riesgo de durabilidad más relevante. La decisión de aglomerante y dosis debe fundamentarse en ensayos específicos para cada proyecto, no en especificaciones genéricas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- IA -->
+<section>
+  <div class="container">
+    <div class="ia-box reveal">
+      <h3>🤖 Declaración sobre el uso de Inteligencia Artificial</h3>
+      <p>En la elaboración de este manuscrito se utilizaron herramientas de inteligencia artificial exclusivamente como apoyo para la búsqueda preliminar de información, la organización bibliográfica, la identificación de literatura relevante y la edición académica del texto.</p>
+      <p style="margin-top:.8rem">El análisis crítico, la interpretación de los resultados, la selección final de las fuentes y las conclusiones corresponden íntegramente al autor, quien asume la responsabilidad por el contenido. Las herramientas de IA no figuran como autoras del trabajo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCIAS -->
+<section id="referencias" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Bibliografía</div>
+      <h2>Referencias principales</h2>
+      <p>Selección de las fuentes que sustentan los hallazgos principales, en formato APA 7.ª edición.</p>
+    </div>
+
+    <ul class="ref-list reveal">
+      <li><strong>Al-Gharbawi, A. S. A., Najemalden, A. M., &amp; Fattah, M. Y.</strong> (2023). Expansive soil stabilization with lime, cement, and silica fume. <em>Applied Sciences, 13</em>(1), 436. <a href="https://doi.org/10.3390/app13010436" target="_blank" rel="noopener">doi.org/10.3390/app13010436</a></li>
+      <li><strong>Bell, F. G.</strong> (1996). Lime stabilization of clay minerals and soils. <em>Engineering Geology, 42</em>(4), 223–237. <a href="https://doi.org/10.1016/0013-7952(96)00028-2" target="_blank" rel="noopener">doi.org/10.1016/0013-7952(96)00028-2</a></li>
+      <li><strong>Islam, K. M., &amp; Gassman, S. L.</strong> (2023). Predicting flexible pavement distress and IRI considering subgrade resilient modulus of fine-grained soils using MEPDG. <em>Materials, 16</em>(3), 1126. <a href="https://doi.org/10.3390/ma16031126" target="_blank" rel="noopener">doi.org/10.3390/ma16031126</a></li>
+      <li><strong>Little, D. N., &amp; Nair, S.</strong> (2009). <em>Recommended practice for stabilization of subgrade soils and base materials</em> (NCHRP Web-Only Document 144). Transportation Research Board.</li>
+      <li><strong>Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al.</strong> (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. <em>BMJ, 372</em>, n71. <a href="https://doi.org/10.1136/bmj.n71" target="_blank" rel="noopener">doi.org/10.1136/bmj.n71</a></li>
+      <li><strong>Pandey, A., &amp; Rabbani, D.</strong> (2017). Stabilisation of pavement subgrade soil using lime and cement: Review. <em>International Research Journal of Engineering and Technology, 4</em>(5), 5733–5735.</li>
+      <li><strong>Sherwood, P. T.</strong> (1993). <em>Soil stabilization with cement and lime: State of the art review.</em> Transport Research Laboratory, HMSO.</li>
+      <li><strong>Utkarsh, &amp; Jain, P.</strong> (2024). A review on innovative approaches to expansive soil stabilization. <em>Science and Engineering of Composite Materials, 31</em>(1), 20240005. <a href="https://doi.org/10.1515/secm-2024-0005" target="_blank" rel="noopener">doi.org/10.1515/secm-2024-0005</a></li>
+      <li><strong>American Association of State Highway and Transportation Officials.</strong> (2022). <em>Standard specifications for transportation materials and methods of sampling and testing.</em> AASHTO.</li>
+      <li><strong>ASTM International.</strong> (2023). <em>Annual book of ASTM standards: Soil and rock.</em> ASTM International.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="author">Álvaro José Jaimes Jiménez</div>
+    <div>Ingeniero Civil · Especialización en Geotecnia (en curso), Universidad del Valle</div>
+    <div>Director de Obras, INFITULUA E.I.C.E. · Docente, UCEVA</div>
+    <div>Tuluá, Valle del Cauca, Colombia · <a href="mailto:alvarojjaimes@gmail.com">alvarojjaimes@gmail.com</a></div>
+    <div class="small">© <span id="yr"></span> · Revisión sistemática de literatura · Sitio educativo divulgativo</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Volver arriba">↑</button>
+
+<script>
+  // Menú móvil
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Botón volver arriba
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  // Animaciones reveal con IntersectionObserver
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Año
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
